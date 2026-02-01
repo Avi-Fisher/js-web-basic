@@ -1,0 +1,17 @@
+html {
+    margin: 0;
+}
+
+
+#displayBox {
+    background-color: blueviolet;
+    height: 50px;
+    width: 50px;
+    margin-top: 12px;
+}
+
+#sun-moon {
+    position: absolute;
+    margin-left: 87%;
+    margin-top: -5.5rem;
+}
